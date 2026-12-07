@@ -1,3 +1,3 @@
 # Database
 
-Reuse the professor's A3 schema as the starting point. Do not run destructive initialization against an existing A3 database. Schema and seed scripts will be added after reviewing the final project requirements.
+The A3 schema is reused in `../database.js`, with a separate database named `Health_Bridge`. Run `npm run db:init` from the project root. No tables are dropped and no sample records are inserted.
